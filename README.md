@@ -1,0 +1,5 @@
+This project develops a **classification model to predict whether a loan application should be approved based on borrower characteristics** using the Lending Club dataset. The process begins with loading and cleaning the dataset, followed by preprocessing and normalization to prepare the data for analysis. Relevant features are selected to improve model performance and ensure meaningful predictions. 
+
+The dataset is then split into training, validation, and testing sets to evaluate the models effectively. Two machine learning algorithms, **Logistic Regression and Decision Tree**, are trained and validated to classify loan approval cases. Hyperparameter tuning and cross-validation techniques are used to improve the model’s performance. 
+
+Finally, the model is evaluated using metrics such as **accuracy, precision, recall, and F1-score**. The project also addresses dataset imbalance and suggests further improvements by experimenting with advanced models like **SVM and KNN** to achieve better prediction accuracy in future implementations. 
